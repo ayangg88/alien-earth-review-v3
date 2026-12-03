@@ -5,6 +5,10 @@
 
 An alien tourist has crossed interstellar space only to meet Earth's maze of hotel access systems. This one-star review reserves its sharpest disappointment for a door that demanded one more credential.
 
+## Why one star
+
+Interstellar travel was routine; the hotel's door was the true obstacle.
+
 > Every door here needs a different key, card, code, or secret knock, and half of them beep at you. One star; I have conquered interstellar travel and was defeated by a hotel door.
 
 ## How to run

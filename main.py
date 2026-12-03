@@ -1,4 +1,8 @@
-"""Generate the deterministic one-star review submitted for One-Star Earth."""
+"""Generate the deterministic one-star review submitted for One-Star Earth.
+
+The validator stays deliberately small so the same review is reproducible in
+any standard-library Python environment.
+"""
 
 import re
 from pathlib import Path
